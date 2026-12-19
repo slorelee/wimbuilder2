@@ -37,6 +37,11 @@ if exist "%X_SYS%\DiagSvcs\" rd /s /q "%X_SYS%\DiagSvcs"
 if exist "%X_SYS%\diagER.dll" del /f /a /q "%X_SYS%\diagER.dll"
 if exist "%X_SYS%\diagtrack.dll" del /f /a /q "%X_SYS%\diagtrack.dll"
 
+if exist "%X%\Windows\servicing\MumX\" (
+  dir "%X%\Windows\servicing\MumX"
+  rd /s /q "%X%\Windows\servicing\MumX"
+)
+
 if "x%opt[slim.winre_sources]%"=="xtrue" rd /s /q "%X%\sources"
 
 rem //-

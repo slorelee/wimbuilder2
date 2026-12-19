@@ -23,6 +23,18 @@ if %VER[3]% GEQ 28000 (
   )
 )
 
+if %VER[3]% GEQ 26100 (
+  if %VER[4]% GEQ 10251 (
+    set _SRD_Files=srd_26x00.10251.7z
+  )
+)
+
+if %VER[3]% GEQ 29728 (
+  if %VER[4]% GEQ 1002 (
+    set _SRD_Files=srd_29728.1002.7z
+  )
+)
+
 if exist %_SRD_Files% (
   call Extract2X %_SRD_Files% "%X%\ProgramData\Microsoft\Windows\AppRepository\"
 )
